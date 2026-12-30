@@ -103,3 +103,11 @@ body {
     margin-top: .5rem;
     color: var(--gray-500);
 }
+
+@media (min-width: 48rem) {
+    body {
+        background-position:
+            right 52vw bottom 35vh,
+            left 60vw top 48vh;
+    }
+}
