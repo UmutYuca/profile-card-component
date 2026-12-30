@@ -1,0 +1,105 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --blue-600: hsl(185, 75%, 39%);
+    --navy-950: hsl(229, 23%, 23%);
+    --gray-500: hsl(227, 10%, 46%);
+    --gray-300: hsl(240, 1%, 81%);
+    --gray-100: hsl(225, 10%, 92%);
+    --card-shadow: hsla(229, 23%, 23%, .2);
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: grid;
+    place-items: center;
+    background:
+        url("./images/bg-pattern-top.svg") right 43vw bottom 40vh / 978px auto no-repeat,
+        url("./images/bg-pattern-bottom.svg") left 40vw top 44vh / 978px auto no-repeat;
+    background-color: var(--blue-600);
+    font-family: "Kumbh Sans", sans-serif;
+    font-size: 1.125rem;
+}
+
+.profile-card {
+    width: calc(100% - 3rem);
+    max-width: 22rem;
+    background-color: var(--gray-100);
+    display: grid;
+    text-align: center;
+    gap: 1rem;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 .5rem 1.5rem var(--card-shadow);
+}
+
+.profile-cover {
+    width: 100%;
+    position: relative;
+}
+
+.cover {
+    width: 100%;
+    display: block;
+}
+
+.avatar {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -3rem;
+    background-color: var(--gray-100);
+    border: 4px solid var(--gray-100);
+    border-radius: 50%;
+}
+
+.profile-text {
+    display: grid;
+    gap: .5rem;
+    margin: 3rem auto 1rem;
+}
+
+.profile-text h1 {
+    font-size: 1em;
+    font-weight: 700;
+    color: var(--navy-950);
+}
+
+.profile-text span {
+    font-weight: 400;
+    margin-left: .5rem;
+    color: var(--gray-500);
+}
+
+.profile-text p {
+    font-size: 1rem;
+    color: var(--gray-500);
+}
+
+.profile-stats {
+    display: flex;
+    justify-content: space-around;
+    border-top: 1.5px solid var(--gray-300);
+    padding: 1.5rem;
+    list-style-type: none;
+}
+
+.profile-stats strong {
+    font-size: 1em;
+    font-weight: 700;
+    color: var(--navy-950);
+}
+
+.profile-stats p {
+    font-size: .8rem;
+    letter-spacing: .1em;
+    margin-top: .5rem;
+    color: var(--gray-500);
+}
